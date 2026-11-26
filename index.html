@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>beautyshoes. | Shoe Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">୨୧</span>
+            beautyshoes.
+        </a>
+
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#produk">Produk</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#keranjang">Keranjang</a>
+        </div>
+
+        <a href="#keranjang" class="cart-icon">
+            🛒 <span id="cart-count">0</span>
+        </a>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <p class="subtitle">STEP INTO YOUR STYLE ✦</p>
+
+            <h1>
+                Find Your<br>
+                Perfect <span>Shoes.</span>
+            </h1>
+
+            <p class="description">
+                Temukan sepatu favoritmu dengan
+                desain keren dan kenyamanan terbaik.
+                Tampil percaya diri di setiap langkah!
+            </p>
+
+            <a href="#produk" class="button">
+                Belanja Sekarang →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900"
+                alt="Koleksi sepatu sneakers">
+        </div>
+
+    </section>
+
+
+    <!-- PRODUK -->
+    <section class="produk" id="produk">
+
+        <div class="produk-heading">
+            <div>
+                <h2>Our Collection</h2>
+                <p>Temukan koleksi sepatu terbaik kami.</p>
+            </div>
+
+            <span>NEW COLLECTION ✦</span>
+        </div>
+
+        <div class="produk-list">
+
+            <!-- PRODUK 1 -->
+            <div class="card" data-category="sneakers">
+                <div class="gambar-produk">
+                    <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+                    alt="Lovely Pink">
+                    <span class="label">BEST SELLER</span>
+                </div>
+
+                <div class="card-info">
+                    <p class="jenis">SNEAKERS</p>
+                    <h3>Lovely Pink</h3>
+                    <p class="harga">Rp380.000</p>
+
+                    <button onclick="tambahKeranjang('Lovely Pink', 380000)">
+                        + Keranjang
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- PRODUK 2 -->
+            <div class="card" data-category="casual">
+                <div class="gambar-produk">
+                    <img
+                    src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600"
+                    alt="Creamy Walk">
+                    <span class="label">NEW</span>
+                </div>
+
+                <div class="card-info">
+                    <p class="jenis">CASUAL</p>
+                    <h3>Creamy Walk</h3>
+                    <p class="harga">Rp420.000</p>
+
+                    <button onclick="tambahKeranjang('Creamy Walk', 420000)">
+                        + Keranjang
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- PRODUK 3 -->
+            <div class="card" data-category="sport">
+                <div class="gambar-produk">
+                    <img
+                    src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600"
+                    alt="Black Victory">
+                    <span class="label">POPULAR</span>
+                </div>
+
+                <div class="card-info">
+                    <p class="jenis">SPORT</p>
+                    <h3>Black Victory</h3>
+                    <p class="harga">Rp450.000</p>
+
+                    <button onclick="tambahKeranjang('Black Victory', 450000)">
+                        + Keranjang
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- PRODUK 4 -->
+            <div class="card" data-category="running">
+                <div class="gambar-produk">
+                    <img
+                    src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600"
+                    alt="Dream Run">
+                    <span class="label">SALE</span>
+                </div>
+
+                <div class="card-info">
+                    <p class="jenis">RUNNING</p>
+                    <h3>Dream Run</h3>
+                    <p class="harga">Rp470.000</p>
+
+                    <button onclick="tambahKeranjang('Dream Run', 470000)">
+                        + Keranjang
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- KERANJANG -->
+    <section class="keranjang" id="keranjang">
+
+        <h2>Shopping Cart 🛒</h2>
+        <p class="cart-desc">Produk pilihanmu ada di sini.</p>
+
+        <div id="cart-items">
+            <p class="kosong">Belum ada produk di keranjang.</p>
+        </div>
+
+        <div class="total">
+            <h3>Total Belanja:</h3>
+            <h3 id="cart-total">Rp0</h3>
+        </div>
+
+    </section>
+
+
+    <!-- TENTANG -->
+    <section class="tentang" id="tentang">
+        <h2>Why beautyshoes.?</h2>
+
+        <p>
+            Kami percaya setiap langkah memiliki cerita.
+            Temukan sepatu yang cocok dengan gayamu
+            dan buat setiap langkah lebih istimewa.
+        </p>
+
+        <div class="keunggulan">
+            <div>Kualitas Terbaik</div>
+            <div>Model Kekinian</div>
+            <div>Harga Bersahabat</div>
+            <div>Pilihan Melimpah</div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            ୨୧ beautyshoes.
+        </div>
+
+        <p>Find Your Beauty, One Step at a Time.</p>
+
+        <div class="footer-menu">
+            <a href="#home">Home</a>
+            <a href="#produk">Produk</a>
+            <a href="#tentang">Tentang Kami</a>
+            <a href="#keranjang">Keranjang</a>
+        </div>
+
+        <div class="copyright">
+            © 2026 beautyshoes. All Rights Reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>
